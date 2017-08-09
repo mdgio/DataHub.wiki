@@ -1,4 +1,5 @@
-`{
+```javascript
+{
   "specification": {
     "inputs": [],
     "template": {
@@ -19,4 +20,4 @@
     }
   ]
 }
-`
+```
