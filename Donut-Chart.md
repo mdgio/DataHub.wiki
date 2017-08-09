@@ -1,1 +1,1 @@
-![Socrata Donut Chart](https://raw.githubusercontent.com/wiki/mdgio/DataHub/HoverDonutSocrata.PNG)
+![Socrata Donut Chart](https://raw.githubusercontent.com/wiki/mdgio/DataHub/HoverDonutSocrata.png)
