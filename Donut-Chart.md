@@ -19,3 +19,9 @@ Get the URL that points to the data by using the final 9 characters from the Soc
 2. This is the field that the data is based on and it needs to be a numeric field to make the donut chart work, however if its contained in a string field, at position 2 this field is parsed as a number so that the chart can be drawn.
 
 3. Create the pie chart to be based on that data.
+
+![Socrata Donut Parameters 2](https://raw.githubusercontent.com/wiki/mdgio/DataHub/DonutSocrataParameters2.png)
+
+4. Update the tooltip that populates in the middle of the donut chart.  In this example, the tooltip shows the county field followed by a colon, space and a dollar sign and then puts in the per capita value.
+
+5. Update the field to categorize on.  Note, there must be enough colors available in the range below to cover the amount of categories you will have. 
