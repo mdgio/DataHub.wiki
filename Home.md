@@ -6,4 +6,4 @@ Links to helpful resources:
 * [Cedar API](http://esri.github.io/cedar/)
 * [Vega](https://vega.github.io/vega/)
 * [Vega Editor](http://vega.github.io/vega-editor)
-(::bulb:: Make sure to use the editor for Vega 2 and not 3 or the lite versions)
+(:bulb: Make sure to use the editor for Vega 2 and not 3 or the lite versions)
