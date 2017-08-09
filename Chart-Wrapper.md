@@ -3,35 +3,43 @@ Include the bit below to add in charts to your open data page.  Add in sources b
 
 ```javascript
 {
+  "dataset": {
+    "data": {"features": []},
+    "mappings": {
+      "query": {
+        "where": "1=1",
+        "returnGeometry": false,
+        "returnDistinctValues": false,
+        "returnIdsOnly": false,
+        "returnCountOnly": false,
+        "outFields": "*",
+        "sqlFormat": "standard",
+        "f": "json"
+      }
+    },
+    "query": {
+      "where": "1=1",
+      "returnGeometry": false,
+      "returnDistinctValues": false,
+      "returnIdsOnly": false,
+      "returnCountOnly": false,
+      "outFields": "*",
+      "sqlFormat": "standard",
+      "f": "json"
+    }
+  },
   "specification": {
     "inputs": [],
     "template": {
-      {
-        "data": [
-          {
-            "name": "dummy",
-            "url": "http://example.org",
-            "format": {
-              "type": "json",
-              "property": "features"
-            }
-          }
-        ]
-      {
+      "padding": "strict",
+      "data": [
+        {
+          "name": "dummy",
+          "url": "https://example.org",
+          "format": {"type": "json","property": "features"}
+        }
+      ]
     }
-  },
-  "datasets": [
-    {
-      "data": {
-        "features": []
-      }
-    }
-  ],
-  "series": [
-    {
-      "category": {},
-      "value": {}
-    }
-  ]
+  }
 }
 ```
