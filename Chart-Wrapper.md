@@ -1,3 +1,6 @@
+## Wrapper for charts 
+Include the bit below to add in charts to your open data page.  Add in sources below the dummy data source (necessary to bypass Cedar).  
+
 ```javascript
 {
   "specification": {
