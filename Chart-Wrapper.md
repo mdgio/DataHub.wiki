@@ -43,3 +43,5 @@ Include the bit below to add in charts to your open data page.  Add in sources b
   }
 }
 ```
+
+Add values that you configure in the Vega editor to the template object.
