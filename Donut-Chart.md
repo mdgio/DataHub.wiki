@@ -2,8 +2,17 @@ To create a chart like this,
 
 ![Socrata Donut Chart](https://raw.githubusercontent.com/wiki/mdgio/DataHub/HoverDonutSocrata.png)
 
-copy the content [here](https://github.com/mdgio/DataHub/blob/master/Examples/SocrataCharts/donutChart.json) and follow the instructions below.
+copy the contents [here](https://github.com/mdgio/DataHub/blob/master/Examples/SocrataCharts/donutChart.json) and follow the instructions below.
 
 
 ***
 
+The code will be altered in 5 places:
+
+![Socrata Donut Parameters 1](https://raw.githubusercontent.com/wiki/mdgio/DataHub/DonutSocrataParameters1.png)
+
+1. Update the URL to point to your Socrata dataset.  For example, in the sample above uses this Socrata dataset:
+[https://data.maryland.gov/Budget/Per-Capita-County-Revenues-By-Source-Fiscal-Year-2/bu35-imdp](https://data.maryland.gov/Budget/Per-Capita-County-Revenues-By-Source-Fiscal-Year-2/bu35-imdp)
+
+Get the URL that points to the data by using the final 9 characters from the Socrata URL like this:
+[https://data.maryland.gov/resource/bu35-imdp.json](https://data.maryland.gov/resource/bu35-imdp.json)
