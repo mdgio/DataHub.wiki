@@ -1,4 +1,4 @@
-{
+`{
   "specification": {
     "inputs": [],
     "template": {
@@ -19,3 +19,4 @@
     }
   ]
 }
+`
